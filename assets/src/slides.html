@@ -1,0 +1,16 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><style>.frame>*{position:relative}
+.frame{width:960px;height:540px;padding:26px 48px 0}
+.stage{position:relative;width:864px;height:486px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
+.stage img{position:absolute;inset:0;width:100%;opacity:0}
+.cap{position:absolute;left:48px;bottom:6px;font:500 15px 'JetBrains Mono';color:var(--text-secondary)}
+.cap b{color:var(--text-primary);font-weight:600}
+</style></head><body><div class="frame"><div class="stage"><img id="s0" src="../../analysis/render/slide-01.png"><img id="s1" src="../../analysis/render/slide-02.png"><img id="s2" src="../../analysis/render/slide-03.png"><img id="s3" src="../../analysis/render/slide-04.png"><img id="s4" src="../../analysis/render/slide-05.png"><img id="s5" src="../../analysis/render/slide-06.png"><img id="s6" src="../../analysis/render/slide-07.png"><img id="s7" src="../../analysis/render/slide-08.png"><img id="s8" src="../../analysis/render/slide-09.png"><img id="s9" src="../../analysis/render/slide-10.png"><img id="s10" src="../../analysis/render/slide-11.png"><img id="s11" src="../../analysis/render/slide-12.png"><img id="s12" src="../../analysis/render/slide-13.png"><img id="s13" src="../../analysis/render/slide-14.png"></div><div class="cap" id="c"></div></div><script>
+const K=["title", "section", "bullets", "equation", "table", "section", "figure + bullets", "figure", "section", "figure + bullets", "bullets", "references", "section", "figure + bullets"], STEP=0.9;
+function render(t){
+  const i=Math.min(K.length-1,Math.floor(t/STEP)), f=Math.min(1,(t-i*STEP)/0.15);
+  for(let j=0;j<K.length;j++){const e=document.getElementById('s'+j);
+    e.style.opacity=j==i?f:(j==i-1?1:0); e.style.zIndex=j==i?2:1;}
+  document.getElementById('c').innerHTML='<b>slide '+String(i+1).padStart(2,'0')+' / '+K.length+'</b> · '+K[i];
+}
+render(0);
+</script></body></html>

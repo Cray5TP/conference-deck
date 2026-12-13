@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-13",
+  "python": "3.12.8",
+  "python_pptx": "1.0.2",
+  "platform": "Windows 11",
+  "build_seconds_median": 0.176,
+  "build_seconds_min": 0.145,
+  "build_seconds_max": 0.226,
+  "build_runs": 10,
+  "build_seconds_all": [
+    0.214,
+    0.145,
+    0.171,
+    0.145,
+    0.153,
+    0.203,
+    0.226,
+    0.181,
+    0.167,
+    0.181
+  ],
+  "cli_wall_seconds_median": 1.08,
+  "cli_runs": 5,
+  "lint_seconds_median": 0.032,
+  "lint_findings_on_example": 0,
+  "pptx_bytes": 577531,
+  "shapes": {
+    "slides": 14,
+    "text_shapes": 110,
+    "tables": 1,
+    "pictures": 5,
+    "other": 29,
+    "editable_chars": 3228,
+    "native_editable": 111
+  },
+  "planted_problems": {
+    "planted": 5,
+    "caught": 5,
+    "missed": [],
+    "extra_findings": 0,
+    "all": [
+      "slide 3: [font-size] 12 pt in 'Body' (minimum 18 pt)",
+      "slide 3: [too-many-bullets] 8 bullets in 'Body' (maximum 6)",
+      "slide 4: [no-caption] 'Figure (no caption)' has no 'Fig. N.' caption",
+      "slide 5: [overflow] 'Body' needs about 10.3 in, box is 5.2 in",
+      "slide 6: [no-slide-number] slide has no slide-number field"
+    ]
+  },
+  "image_only_deck": {
+    "bytes": 769189,
+    "shapes": {
+      "slides": 14,
+      "text_shapes": 0,
+      "tables": 0,
+      "pictures": 14,
+      "other": 0,
+      "editable_chars": 0,
+      "native_editable": 0
+    },
+    "note": "same 14 slides as full-slide PNGs (1280 px)"
+  }
+}

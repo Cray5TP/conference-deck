@@ -1,0 +1,10 @@
+{
+  "eg_fit_direct": 3.293,
+  "window_direct": [
+    3.55,
+    3.95
+  ],
+  "eg_fit_indirect": 1.089,
+  "eg_window_min": 3.185,
+  "eg_window_max": 3.366
+}

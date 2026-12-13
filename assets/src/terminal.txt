@@ -1,0 +1,9 @@
+0.1.0
+wrote talk.pptx: 14 slides in 0.23 s
+no problems found
+slide 3: [font-size] 12 pt in 'Body' (minimum 18 pt)
+slide 3: [too-many-bullets] 8 bullets in 'Body' (maximum 6)
+slide 4: [no-caption] 'Figure (no caption)' has no 'Fig. N.' caption
+slide 5: [overflow] 'Body' needs about 10.3 in, box is 5.2 in
+slide 6: [no-slide-number] slide has no slide-number field
+5 problem(s) found
