@@ -27,6 +27,12 @@
 
 <p align="center"><img src="assets/slides.gif" alt="Flipping through the 14 slides" width="88%"></p>
 
+## Before → After
+
+<p align="center"><img src="assets/before-after.png" alt="Before and after" width="100%"></p>
+
+Left: the Markdown source of the example talk. Right: six of the 14 slides `confdeck build` makes from it (rendered to PNG; the PowerPoint file itself keeps editable text boxes and tables). Regenerate with `python analysis/before_after.py`.
+
 ## 🤔 Why
 
 Conference talks are mostly the same ten slide shapes: title, section divider, bullets, figure with a numbered caption, equation, table, key message, references, backup. Dragging them together by hand costs an afternoon, and exporting images makes the last-minute fix at the venue impossible. confdeck keeps the text, tables and captions as native PowerPoint objects, so you fix a typo in PowerPoint, not in your source.

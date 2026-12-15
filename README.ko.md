@@ -27,6 +27,12 @@
 
 <p align="center"><img src="assets/slides.gif" alt="14장을 차례로 넘기는 모습" width="88%"></p>
 
+## 전후 비교
+
+<p align="center"><img src="assets/before-after.png" alt="전후 비교" width="100%"></p>
+
+왼쪽은 예제 발표의 Markdown 원문이에요. 오른쪽은 `confdeck build`가 만든 14장 중 6장을 PNG로 렌더한 모습이고, PowerPoint 파일 자체에는 편집 가능한 텍스트 상자와 표가 그대로 있어요. `python analysis/before_after.py`로 다시 만들어요.
+
 ## 🤔 왜 만들었나요
 
 학회 발표는 거의 비슷한 열 가지 슬라이드로 이루어져요. 제목, 구역 구분, 글머리표, 번호 붙은 그림, 수식, 표, 핵심 메시지, 참고문헌, 백업이에요. 손으로 하나씩 맞추면 오후 한나절이 가요. 이미지로 내보내면 현장에서 오타 하나도 못 고쳐요. confdeck은 글자, 표, 그림 설명을 PowerPoint 기본 개체로 남겨서, 원본이 아니라 PowerPoint에서 바로 고칠 수 있어요.
