@@ -27,6 +27,10 @@
 
 <p align="center"><img src="assets/slides.gif" alt="Flipping through the 14 slides" width="88%"></p>
 
+## 🌱 New here?
+
+Preparing a conference talk usually means dragging boxes around in PowerPoint for an afternoon. confdeck lets you write the talk as a plain text file (Markdown: `#` for a section, `-` for a bullet) and builds the whole PowerPoint for you. The slides are real PowerPoint objects, so you can still fix a typo on the day. It also checks the deck for common mistakes, like text that is too small or a figure with no caption. It suits researchers and anyone giving talks who would rather write than drag. The headline **0.18 s for 14 slides** is how long the build takes: less than a blink. **5 / 5** means we hid five mistakes in a test deck on purpose, and the checker found all five without raising a false alarm.
+
 ## Before → After
 
 <p align="center"><img src="assets/before-after.png" alt="Before and after" width="100%"></p>
@@ -99,6 +103,8 @@ Inline: `**bold**`, `^sup^`, `~sub~`, and `$\alpha$`-style Greek letters in bull
 </tr>
 </table>
 
+**What good vs. bad looks like:** build time is better when lower, but anything under a few seconds is fine for a talk. The number that matters more is "editable shapes": more than 0 means you can click into the text and fix it, while 0 means the slides are just pictures. For the checker, you want "caught" high and "false alarms" at 0, since false alarms make you stop trusting it. File size is better when smaller; the editable file is smaller than the picture version.
+
 How measured: `python analysis/bench.py` (output `analysis/results.json`), Windows 11, Python 3.12.8, python-pptx 1.0.2, 2026-12-13. Build time is parse + equation render + layout + save, 10 consecutive runs with the equation cache cleared. The planted deck (`analysis/bad.md`) has 3 problems written in Markdown (8 bullets, a figure without caption, a text that cannot fit) and 2 planted into the built file (a 12 pt run, a deleted slide-number field). The image-only deck is made from the PowerPoint-rendered thumbnails of the same 14 slides. Thumbnails: PowerPoint (COM) saved the deck as PDF and PyMuPDF converted it to PNG (`analysis/render_pptx.py`; it uses LibreOffice instead if `soffice` is on PATH). The slides in the thumbnail grid were checked by eye.
 
 ## ⚙️ How it works
@@ -117,6 +123,29 @@ Themes: `navy` (default, `#1F3864` + orange `#ED7D31` key band), `mono`, `forest
 - Layouts are fixed (no custom templates yet). Numbers in the README come from one machine and one example deck; build time depends on figure sizes.
 - Thumbnails were rendered with PowerPoint on Windows. I did not render the deck in Keynote or Google Slides, and LibreOffice was not installed here, so that path is untested.
 - Bullets nest one level deep; `^sup^`/`~sub~` markers do not nest.
+
+## 📖 Words used here
+
+- **Markdown**: a simple way to write formatted text with plain characters, for example `#` for a heading and `-` for a bullet.
+- **PowerPoint / `.pptx`**: Microsoft's slide program and its file format.
+- **Editable shapes / native objects**: text boxes, tables and numbers that PowerPoint itself understands, so you can click and change them. The opposite is a slide that is only a screenshot.
+- **Lint / linter**: a checker that reads a finished file and points out likely mistakes, like a spell-checker for slide design.
+- **Planted problems / false alarm**: mistakes we added to a test deck on purpose to see if the checker finds them. A false alarm is when it complains about something that is actually fine.
+- **Front matter**: a small header at the top of the file with the title, authors and date.
+- **Affiliation**: the university or company a speaker belongs to.
+- **Superscript / subscript**: small raised or lowered characters, like the 2 in cm^2^ or the g in E~g~.
+- **LaTeX / equation / mathtext**: LaTeX is a way to write math as text. matplotlib's mathtext draws it as a picture.
+- **Alt text**: a text description stored with a picture, for screen readers and for keeping the source.
+- **Aspect-fit**: scaling a picture to fit the space without stretching it.
+- **pt (point)**: a unit for font size. Talk text under 18 pt is hard to read from the back of a room.
+- **Speaker notes**: private notes for the presenter that the audience does not see.
+- **Backup slides**: extra slides placed after the end, kept for questions.
+- **Theme**: a ready-made color and font set.
+- **Slide-number field**: a real PowerPoint field that numbers slides by itself.
+- **Median / min / max**: the middle, fastest and slowest of the repeated runs.
+- **Python / python-pptx / pyyaml / matplotlib**: the Python language and the libraries confdeck uses to write PowerPoint files, read the header, and draw equations.
+- **PDF / PNG / COM / LibreOffice**: PDF and PNG are document and image formats. COM is how a program remotely controls PowerPoint on Windows; LibreOffice is a free office suite that can do the same job.
+- **Keynote / Google Slides**: other slide programs, not tested here.
 
 ## ⭐ If this helped
 
