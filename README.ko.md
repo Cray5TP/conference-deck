@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero.png" alt="Markdown in. Editable deck out. 14장을 0.18초에 만들고, 편집 가능한 도형 111개." width="100%"></p>
+<p align="center"><img src="assets/hero.ko.png" alt="Markdown in. Editable deck out. 14장을 0.18초에 만들고, 편집 가능한 도형 111개." width="100%"></p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-191919?style=flat-square" alt="MIT"></a>
@@ -21,7 +21,7 @@
 
 <p align="center"><a href="#-설치">🚀 설치</a> · <a href="#-결과">📊 결과</a> · <a href="#%EF%B8%8F-동작-방식">⚙️ 동작 방식</a> · <a href="README.md">🇺🇸 English</a></p>
 
-<p align="center"><img src="assets/thumbs.png" alt="PowerPoint로 렌더링한 예제 발표 14장 전체" width="100%"></p>
+<p align="center"><img src="assets/thumbs.ko.png" alt="PowerPoint로 렌더링한 예제 발표 14장 전체" width="100%"></p>
 
 <p align="center"><sub>예제 발표(<code>examples/talk.md</code>, 합성 데이터만 사용)를 PowerPoint로 렌더링한 모습이에요. 슬라이드 종류는 Markdown 내용에서 자동으로 정해져요.</sub></p>
 
@@ -29,7 +29,7 @@
 
 ## 전후 비교
 
-<p align="center"><img src="assets/before-after.png" alt="전후 비교" width="100%"></p>
+<p align="center"><img src="assets/before-after.ko.png" alt="전후 비교" width="100%"></p>
 
 왼쪽은 예제 발표의 Markdown 원문이에요. 오른쪽은 `confdeck build`가 만든 14장 중 6장을 PNG로 렌더한 모습이고, PowerPoint 파일 자체에는 편집 가능한 텍스트 상자와 표가 그대로 있어요. `python analysis/before_after.py`로 다시 만들어요.
 
@@ -90,12 +90,12 @@ Note: What to say here.
 
 <table align="center">
 <tr>
-<td align="center" width="50%"><img src="assets/fig1-planted.png" alt="심어 둔 문제 5개 중 5개 검출"><br><sub><b>Fig. 1</b> 문제 5개를 일부러 심은 발표: 점검기가 5개를 모두 찾았고 다른 것은 하나도 보고하지 않았어요.</sub></td>
-<td align="center" width="50%"><img src="assets/fig2-editable.png" alt="편집 가능 도형 111개 대 0개"><br><sub><b>Fig. 2</b> confdeck 발표는 편집 가능한 도형 111개(글자 3,228자), 슬라이드 스크린샷 발표는 0개예요.</sub></td>
+<td align="center" width="50%"><img src="assets/fig1-planted.ko.png" alt="심어 둔 문제 5개 중 5개 검출"><br><sub><b>Fig. 1</b> 문제 5개를 일부러 심은 발표: 점검기가 5개를 모두 찾았고 다른 것은 하나도 보고하지 않았어요.</sub></td>
+<td align="center" width="50%"><img src="assets/fig2-editable.ko.png" alt="편집 가능 도형 111개 대 0개"><br><sub><b>Fig. 2</b> confdeck 발표는 편집 가능한 도형 111개(글자 3,228자), 슬라이드 스크린샷 발표는 0개예요.</sub></td>
 </tr>
 <tr>
-<td align="center" width="50%"><img src="assets/fig3-build.png" alt="10회 빌드 시간"><br><sub><b>Fig. 3</b> 14장 예제 빌드 시간: 중앙값 0.176초(최소 0.145, 최대 0.226). 점검은 32 ms예요.</sub></td>
-<td align="center" width="50%"><img src="assets/fig4-size.png" alt="파일 크기 564 KB 대 751 KB"><br><sub><b>Fig. 4</b> 파일 크기: 편집 가능한 564 KB, 1280 px 전체 슬라이드 PNG로는 751 KB예요.</sub></td>
+<td align="center" width="50%"><img src="assets/fig3-build.ko.png" alt="10회 빌드 시간"><br><sub><b>Fig. 3</b> 14장 예제 빌드 시간: 중앙값 0.176초(최소 0.145, 최대 0.226). 점검은 32 ms예요.</sub></td>
+<td align="center" width="50%"><img src="assets/fig4-size.ko.png" alt="파일 크기 564 KB 대 751 KB"><br><sub><b>Fig. 4</b> 파일 크기: 편집 가능한 564 KB, 1280 px 전체 슬라이드 PNG로는 751 KB예요.</sub></td>
 </tr>
 </table>
 
